@@ -1,0 +1,244 @@
+/* 
+InsightForge AI - Premium Stylesheet
+Author: Joshua Amuthanilavan
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Reset & Base fonts */
+html, body, [data-testid="stAppViewContainer"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0B0E14;
+    color: #FAFAFA;
+}
+
+/* Gradient background for the app */
+[data-testid="stAppViewContainer"]::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle at 10% 20%, rgba(90, 75, 218, 0.08) 0%, rgba(0, 0, 0, 0) 50%),
+                radial-gradient(circle at 90% 80%, rgba(0, 210, 255, 0.05) 0%, rgba(0, 0, 0, 0) 50%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #0F121C;
+    border-right: 1px solid #1E2330;
+    backdrop-filter: blur(10px);
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h1 {
+    color: #FAFAFA;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #6C63FF 0%, #00D2FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Custom cards with Glassmorphism */
+.glass-card {
+    background: rgba(30, 35, 48, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.glass-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(108, 99, 255, 0.3);
+    box-shadow: 0 12px 40px 0 rgba(108, 99, 255, 0.15);
+}
+
+/* KPI Card specifics */
+.kpi-card {
+    background: linear-gradient(135deg, rgba(30, 35, 48, 0.6) 0%, rgba(15, 18, 28, 0.6) 100%);
+    border-left: 4px solid #6C63FF;
+}
+
+.kpi-card.blue { border-left-color: #00D2FF; }
+.kpi-card.green { border-left-color: #00E676; }
+.kpi-card.orange { border-left-color: #FF8A5C; }
+.kpi-card.red { border-left-color: #FF5252; }
+
+.kpi-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #FAFAFA;
+    line-height: 1.2;
+    margin-top: 4px;
+    background: linear-gradient(90deg, #FAFAFA 0%, #B0B8C1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.kpi-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #B0B8C1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Chat interfaces styling */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.chat-bubble {
+    padding: 16px 20px;
+    border-radius: 16px;
+    max-width: 85%;
+    line-height: 1.5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.chat-bubble.user {
+    background: linear-gradient(135deg, #6C63FF 0%, #5A4BEA 100%);
+    color: #FFFFFF;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.chat-bubble.assistant {
+    background: rgba(30, 35, 48, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: #FAFAFA;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+    backdrop-filter: blur(8px);
+}
+
+/* Streamlit override elements */
+div[data-testid="stMetricValue"] {
+    font-size: 2.2rem !important;
+    font-weight: 700 !important;
+    color: #FAFAFA !important;
+}
+
+div[data-testid="stMetricLabel"] {
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+    color: #B0B8C1 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Custom styled tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: rgba(30, 35, 48, 0.3);
+    padding: 6px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 40px;
+    white-space: pre-wrap;
+    background-color: transparent;
+    border-radius: 6px;
+    color: #B0B8C1;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: none;
+    padding: 0px 16px;
+    transition: all 0.2s ease;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    color: #FAFAFA;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #6C63FF !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+}
+
+/* Glowing buttons */
+.stButton>button {
+    background: linear-gradient(135deg, #6C63FF 0%, #5A4BEA 100%) !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px 24px !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(108, 99, 255, 0.2) !important;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(108, 99, 255, 0.4) !important;
+}
+
+.stButton>button:active {
+    transform: translateY(0px) !important;
+}
+
+/* Scrollbar tweaks */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B0E14;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #21252B;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #30363D;
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.badge-info { background-color: rgba(68, 138, 255, 0.2); color: #448AFF; border: 1px solid rgba(68, 138, 255, 0.3); }
+.badge-success { background-color: rgba(0, 230, 118, 0.2); color: #00E676; border: 1px solid rgba(0, 230, 118, 0.3); }
+.badge-warning { background-color: rgba(255, 193, 7, 0.2); color: #FFC107; border: 1px solid rgba(255, 193, 7, 0.3); }
+.badge-danger { background-color: rgba(255, 82, 82, 0.2); color: #FF5252; border: 1px solid rgba(255, 82, 82, 0.3); }
+
+/* Animation classes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animated-fade-in {
+    animation: fadeInUp 0.5s ease forwards;
+}

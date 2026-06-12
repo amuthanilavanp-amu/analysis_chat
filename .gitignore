@@ -1,0 +1,75 @@
+# =========================
+# InsightForge AI .gitignore
+# =========================
+
+# ---------- Environment & Secrets ----------
+.env
+.env.*
+.streamlit/secrets.toml
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ---------- Virtual Environments ----------
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ---------- Distribution / Packaging ----------
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+
+# ---------- Testing ----------
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+*.cover
+.tox/
+.nox/
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Uploaded Data ----------
+uploaded_data/
+temp_data/
+*.sqlite
+*.db
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Misc ----------
+*.bak
+*.tmp
+*.temp
+
+# ---------- ML Models & Outputs ----------
+catboost_info/
+

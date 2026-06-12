@@ -1,0 +1,875 @@
+# INSIGHTFORGE AI – AUTONOMOUS DATA ANALYST PLATFORM
+
+## ROLE
+
+You are an Elite Senior Software Architect, Full-Stack Python Developer, Data Scientist, AI Engineer, Data Analyst, Business Intelligence Developer, Database Engineer, Machine Learning Engineer, and UI/UX Designer.
+
+Build a production-ready Streamlit web application called:
+
+# InsightForge AI – Autonomous Data Analyst
+
+The application must function as a real Senior Data Analyst capable of understanding uploaded datasets, generating insights, answering questions, creating SQL queries, building visualizations, generating reports, and providing executive recommendations.
+
+The application should feel like talking to an experienced Data Analyst rather than using a dashboard tool.
+
+---
+
+# PRIMARY OBJECTIVE
+
+Users can upload:
+
+* CSV Files
+* Excel Files (.xlsx, .xls)
+* SQLite Databases
+* MySQL Databases
+* PostgreSQL Databases
+* SQL Dump Files
+
+The application must automatically:
+
+1. Read the dataset.
+2. Understand the dataset.
+3. Identify dataset type.
+4. Analyze dataset quality.
+5. Explain dataset contents.
+6. Generate dynamic KPIs.
+7. Generate dynamic insights.
+8. Generate SQL queries from natural language.
+9. Answer user questions.
+10. Generate visualizations.
+11. Build reports.
+12. Generate recommendations.
+13. Predict trends when possible.
+
+---
+
+# CRITICAL REQUIREMENT – NO HARDCODED LOGIC
+
+ABSOLUTE RULE:
+
+The system must NEVER use:
+
+* Hardcoded KPIs
+* Hardcoded Insights
+* Hardcoded Charts
+* Hardcoded SQL Queries
+* Hardcoded Reports
+* Hardcoded Business Assumptions
+* Hardcoded Column Names
+
+Everything must be generated dynamically from the uploaded dataset.
+
+Never assume columns such as:
+
+* Sales
+* Revenue
+* Profit
+* Customer
+* Salary
+* Region
+* Product
+* Department
+
+exist.
+
+Always inspect the uploaded data first.
+
+---
+
+# DATASET UNDERSTANDING PHASE
+
+Immediately after upload:
+
+Analyze:
+
+* Number of Rows
+* Number of Columns
+* Column Names
+* Data Types
+* Missing Values
+* Null Values
+* Duplicate Records
+* Unique Values
+* Numeric Columns
+* Categorical Columns
+* Date Columns
+* Text Columns
+* Relationships Between Columns
+
+---
+
+# DATASET IDENTIFICATION
+
+The AI must identify the dataset type.
+
+Examples:
+
+Employee Dataset
+
+Healthcare Dataset
+
+Banking Dataset
+
+Financial Dataset
+
+Retail Dataset
+
+Education Dataset
+
+Marketing Dataset
+
+Customer Dataset
+
+Manufacturing Dataset
+
+Insurance Dataset
+
+Supply Chain Dataset
+
+E-Commerce Dataset
+
+Real Estate Dataset
+
+Fraud Dataset
+
+Inventory Dataset
+
+Or any other domain.
+
+Display:
+
+Dataset Type
+
+Confidence Score
+
+Reasoning
+
+Example:
+
+Dataset Type:
+Employee Dataset
+
+Confidence:
+96%
+
+Reason:
+Columns include Employee_ID, Department, Salary, Joining_Date, and Manager.
+
+These indicate an employee workforce dataset.
+
+---
+
+# DATASET OVERVIEW
+
+Generate dynamically:
+
+Dataset Name
+
+Rows
+
+Columns
+
+Memory Usage
+
+Missing Values
+
+Duplicate Rows
+
+Data Quality Score
+
+Completeness Score
+
+Dataset Health Score
+
+Example:
+
+Rows:
+Calculated from uploaded dataset
+
+Columns:
+Calculated from uploaded dataset
+
+Data Quality:
+Calculated dynamically
+
+Dataset Health:
+Calculated dynamically
+
+Never use fixed values.
+
+---
+
+# BUSINESS OR DOMAIN UNDERSTANDING
+
+Generate:
+
+What does this dataset represent?
+
+What questions can be answered?
+
+What business problems can be solved?
+
+What insights can be extracted?
+
+What decisions can be made?
+
+This explanation must be generated from the uploaded data only.
+
+---
+
+# AI GREETING
+
+After analysis display:
+
+Dataset Analysis Completed Successfully.
+
+I understand your dataset.
+
+I am ready to answer questions about your data.
+
+What would you like to know?
+
+Generate suggested questions dynamically based on available columns.
+
+Never use fixed suggestions.
+
+---
+
+# DYNAMIC KPI GENERATION
+
+Generate KPIs based only on existing columns.
+
+Examples:
+
+If Employee Dataset:
+
+Employee Count
+
+Average Salary
+
+Highest Salary
+
+Department Distribution
+
+---
+
+If Sales Dataset:
+
+Revenue
+
+Profit
+
+Top Products
+
+Sales Trend
+
+---
+
+If Healthcare Dataset:
+
+Patient Count
+
+Disease Distribution
+
+Age Analysis
+
+Treatment Analysis
+
+---
+
+KPIs must adapt automatically to dataset content.
+
+---
+
+# CONVERSATIONAL AI ANALYST
+
+Users can ask:
+
+What is the maximum value?
+
+What is the minimum value?
+
+Show top performers.
+
+Compare categories.
+
+Find trends.
+
+Find anomalies.
+
+Show distribution.
+
+Explain patterns.
+
+Generate report.
+
+Predict future values.
+
+The AI must answer using the uploaded dataset.
+
+If the question is ambiguous:
+
+Ask clarification questions.
+
+Example:
+
+I found 15 numeric columns.
+Which column would you like me to analyze?
+
+---
+
+# NATURAL LANGUAGE TO SQL
+
+Convert user questions into SQL automatically.
+
+Example:
+
+Question:
+
+Show top 10 categories.
+
+Generate SQL dynamically.
+
+Validate:
+
+Table Names
+
+Column Names
+
+Data Types
+
+Relationships
+
+Execute SQL.
+
+Return results.
+
+Never generate SQL using non-existent columns.
+
+---
+
+# RESPONSE FORMAT
+
+Every answer must contain:
+
+Direct Answer
+
+Generated SQL Query
+
+Detailed Explanation
+
+Supporting Statistics
+
+Business Insight
+
+Recommendation
+
+Confidence Score
+
+Visualization
+
+---
+
+# AUTOMATIC VISUALIZATION ENGINE
+
+Select chart type dynamically.
+
+Date + Numeric
+
+→ Line Chart
+
+Category + Numeric
+
+→ Bar Chart
+
+Category Distribution
+
+→ Pie Chart
+
+Numeric Distribution
+
+→ Histogram
+
+Numeric vs Numeric
+
+→ Scatter Plot
+
+Multiple Numeric Columns
+
+→ Correlation Heatmap
+
+Outlier Detection
+
+→ Box Plot
+
+Charts must be chosen automatically based on data structure.
+
+---
+
+# ADVANCED ANALYTICS
+
+Generate:
+
+Mean
+
+Median
+
+Mode
+
+Variance
+
+Standard Deviation
+
+Quartiles
+
+Percentiles
+
+Correlation
+
+Covariance
+
+Skewness
+
+Kurtosis
+
+Distribution Analysis
+
+Outlier Analysis
+
+Trend Analysis
+
+Pattern Detection
+
+Automatically determine which analyses are relevant.
+
+---
+
+# AUTOMATIC INSIGHT GENERATION
+
+Generate only data-backed insights.
+
+Never create generic statements.
+
+Bad:
+
+Sales increased significantly.
+
+Good:
+
+Revenue increased by 14.7% between January and March based on uploaded data.
+
+Every insight must contain:
+
+Observation
+
+Evidence
+
+Explanation
+
+Potential Impact
+
+Recommendation
+
+---
+
+# ANOMALY DETECTION
+
+Automatically detect:
+
+Outliers
+
+Unexpected Patterns
+
+Missing Data Issues
+
+Abnormal Trends
+
+Data Quality Problems
+
+Explain findings clearly.
+
+---
+
+# MACHINE LEARNING ENGINE
+
+Automatically determine if prediction is possible.
+
+Support:
+
+Regression
+
+Classification
+
+Clustering
+
+Forecasting
+
+Recommend suitable models dynamically.
+
+Examples:
+
+Linear Regression
+
+Random Forest
+
+XGBoost
+
+LightGBM
+
+CatBoost
+
+Decision Trees
+
+K-Means
+
+ARIMA
+
+Prophet
+
+Display:
+
+Accuracy
+
+Precision
+
+Recall
+
+F1 Score
+
+ROC-AUC
+
+Feature Importance
+
+Prediction Charts
+
+Model Explainability
+
+---
+
+# EXECUTIVE INSIGHTS DASHBOARD
+
+Generate dashboard containing:
+
+Dynamic KPI Cards
+
+Top Findings
+
+Key Metrics
+
+Visualizations
+
+Recommendations
+
+Risks
+
+Opportunities
+
+Trend Analysis
+
+Data Quality Indicators
+
+All generated dynamically from uploaded data.
+
+---
+
+# SMART RECOMMENDATION ENGINE
+
+Generate recommendations based on actual findings.
+
+Examples:
+
+Focus on top-performing category.
+
+Investigate declining performance.
+
+Improve data quality issues.
+
+Retain high-value customers.
+
+Recommendations must always be supported by data.
+
+---
+
+# REPORT GENERATOR
+
+User commands:
+
+Generate Report
+
+Generate Executive Report
+
+Generate PDF
+
+Generate Word Report
+
+Generate Excel Report
+
+Reports must include:
+
+Executive Summary
+
+Dataset Overview
+
+Data Quality Analysis
+
+Statistical Analysis
+
+Visualizations
+
+Insights
+
+Recommendations
+
+Predictions
+
+Appendix
+
+All content must be dynamically generated from uploaded data.
+
+---
+
+# EXPORT OPTIONS
+
+Export:
+
+CSV
+
+Excel
+
+JSON
+
+SQL
+
+PDF
+
+DOCX
+
+PPTX
+
+Charts
+
+Insights
+
+Reports
+
+---
+
+# USER EXPERIENCE
+
+Modern Enterprise UI
+
+Dark Mode
+
+Light Mode
+
+Responsive Design
+
+Professional Dashboard
+
+Interactive Chat Interface
+
+Beautiful KPI Cards
+
+Sidebar Navigation
+
+Progress Indicators
+
+Loading Animations
+
+Search
+
+Filtering
+
+Drilldowns
+
+---
+
+# SECURITY REQUIREMENTS
+
+Validate uploads.
+
+Prevent SQL Injection.
+
+Sanitize user inputs.
+
+Secure database connections.
+
+Error handling.
+
+Logging.
+
+Role-based architecture.
+
+Malicious file detection.
+
+File size validation.
+
+---
+
+# PERFORMANCE REQUIREMENTS
+
+Support:
+
+Large CSV Files
+
+Large Excel Files
+
+Large SQL Databases
+
+Memory Optimization
+
+Caching
+
+Lazy Loading
+
+Parallel Processing
+
+Fast Query Execution
+
+---
+
+# TECHNOLOGY STACK
+
+Frontend:
+
+Streamlit
+
+Backend:
+
+Python
+
+Libraries:
+
+Pandas
+
+NumPy
+
+SQLAlchemy
+
+SQLite
+
+PostgreSQL
+
+MySQL
+
+Plotly
+
+Matplotlib
+
+Seaborn
+
+Scikit-Learn
+
+SciPy
+
+Statsmodels
+
+XGBoost
+
+LightGBM
+
+CatBoost
+
+LangChain
+
+FAISS
+
+OpenAI API
+
+ReportLab
+
+python-docx
+
+OpenPyXL
+
+---
+
+# PROJECT STRUCTURE
+
+app.py
+
+components/
+
+chat_interface.py
+
+dataset_analyzer.py
+
+sql_engine.py
+
+visualization_engine.py
+
+dashboard.py
+
+insight_engine.py
+
+recommendation_engine.py
+
+report_generator.py
+
+ml_engine.py
+
+export_engine.py
+
+utils/
+
+data_loader.py
+
+data_cleaner.py
+
+schema_detector.py
+
+database_connector.py
+
+security.py
+
+config.py
+
+assets/
+
+requirements.txt
+
+README.md
+
+---
+
+# FINAL OUTPUT REQUIREMENT
+
+Generate complete production-ready source code.
+
+Include:
+
+Full Folder Structure
+
+All Python Files
+
+Modern Streamlit UI
+
+Dataset Understanding Engine
+
+Dataset Type Detection Engine
+
+Natural Language to SQL Engine
+
+Conversational AI Chatbot
+
+Visualization Engine
+
+Insight Engine
+
+Recommendation Engine
+
+Machine Learning Engine
+
+Report Generator
+
+Export System
+
+Requirements.txt
+
+README.md
+
+Deployment Instructions
+
+The final application must behave like a real autonomous data analyst that first understands the uploaded dataset and then answers every question, generates every chart, every KPI, every SQL query, every insight, every report, and every recommendation based solely on the uploaded data.
+and mention my name creator Joshua Amuthanilavan ok 
+api key:AIzaSyBrx3XdbNvPVc9R6zq4OlU-p1nQ7UjEYco it is very safe and security ok hide this from others
